@@ -1,4 +1,6 @@
-## Hi there 👋
+## . ୨୧ . . "Eek.."
+![a7967cf546deb73a2604a062af7fa802](https://github.com/user-attachments/assets/668eff60-dfa3-4440-a44b-576ad41d0279)
+Just to know that I'm not the real kaboodle and its just a username hope u understand ♥︎ !! 
 
 <!--
 **JJUSTKABOODLE/JJUSTKABOODLE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
